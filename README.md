@@ -6,22 +6,22 @@ The project was developed using a React frontend and a Node.js + Express backend
 
 ---
 
-# ✨ Features
+#  Features
 
-- ✅ Create study tasks
-- ✅ Delete tasks
-- ✅ Mark tasks as completed
-- ✅ Filter tasks (All / Open / Completed)
-- ✅ Dark mode support
-- ✅ Task priorities
-- ✅ Subject categorization
-- ✅ Persistent data storage with SQLite
-- ✅ Responsive modern UI
-- ✅ Full-stack architecture
+-  Create study tasks
+-  Delete tasks
+-  Mark tasks as completed
+-  Filter tasks (All / Open / Completed)
+-  Dark mode support
+-  Task priorities
+-  Subject categorization
+-  Persistent data storage with SQLite
+-  Responsive modern UI
+-  Full-stack architecture
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 ## Frontend
 - React
@@ -43,7 +43,7 @@ The project was developed using a React frontend and a Node.js + Express backend
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```bash
 StudySync/
