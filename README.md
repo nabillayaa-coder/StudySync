@@ -60,3 +60,95 @@ StudySync/
 │   └── package.json
 │
 └── README.md
+
+---
+
+#  API Endpoints
+
+Base URL:
+
+```http
+http://localhost:3001
+```
+
+## Health Check
+
+```http
+GET /
+```
+
+Checks if the backend server is running.
+
+---
+
+## Get All Tasks
+
+```http
+GET /tasks
+```
+
+Returns all tasks stored in the SQLite database.
+
+---
+
+## Create Task
+
+```http
+POST /tasks
+```
+
+Example request body:
+
+```json
+{
+  "title": "Study React",
+  "subject": "Web Development",
+  "priority": "High",
+  "dueDate": "2026-05-15"
+}
+```
+
+Example response:
+
+```json
+{
+  "message": "Task created successfully !",
+  "taskId": 1
+}
+```
+
+---
+
+#  Installation
+
+## Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+## Backend
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+---
+
+#  Local Development
+
+Frontend:
+
+```bash
+http://localhost:5173
+```
+
+Backend:
+
+```bash
+http://localhost:3001
+```
